@@ -1,0 +1,16 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "types": "module",
+  "description": "",
+  "license": "ISC",
+  "author": "jayesh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
